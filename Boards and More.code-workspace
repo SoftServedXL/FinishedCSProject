@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../6.1-6.2"
+		},
+		{
+			"path": "../../Strings"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Strings"
+	}
+}

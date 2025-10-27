@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Video Game Comparison</title>
+
+    <!--external css file-->
+    <link rel="stylesheet" href="Table.css">
+
+    <!--internal css-->
+    
+    <style>
+        h1 {
+            text-align: center;
+            color: darkslateblue;
+            font-family: Verdana, sans-serif;
+        }
+
+        table {
+            margin: 25px auto;
+            border-collapse: collapse;
+            width: 85%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            background-color: #fff;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #5e60ce;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f3f3f3;
+        }
+
+        tr:hover {
+            background-color: #dbe2ef;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Video Game Comparison Table</h1>
+
+    <!--inline css used below-->
+    <p style="text-align:center; color: gray; font-size: 1.1em;">
+        Compare popular games based on genre, platform, and price.
+    </p>
+    <!--tr = row-->
+    <!--th = header -->
+    <!--td words inside-->
+    <table>
+        <tr>
+            <th>Title</th>
+            <th>Genre</th>
+            <th>Platform</th>
+            <th>Price (USD)</th>
+        </tr>
+        <tr>
+            <td>Cyberpunk 2077</td>
+            <td>Action RPG</td>
+            <td>PC, PS5, Xbox Series X</td>
+            <td>$59.99</td>
+        </tr>
+        <tr>
+            <td>Elden Ring</td>
+            <td>Open-World RPG</td>
+            <td>PC, PS5, Xbox Series X</td>
+            <td>$69.99</td>
+        </tr>
+        <tr>
+            <td>Minecraft</td>
+            <td>Sandbox / Survival</td>
+            <td>All Platforms</td>
+            <td>$29.99</td>
+        </tr>
+        <tr>
+            <td>Fortnite</td>
+            <td>Battle Royale</td>
+            <td>All Platforms</td>
+            <td>Free</td>
+        </tr>
+        <tr>
+            <td>Stardew Valley</td>
+            <td>Farming / Simulation</td>
+            <td>PC, Switch, Mobile</td>
+            <td>$14.99</td>
+        </tr>
+    </table>
+</body>
+</html>

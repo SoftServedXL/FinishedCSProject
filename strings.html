@@ -1,0 +1,37 @@
+<!--Tom Edwards-->
+<!DOCTYPE html>
+<html lang ="en">
+<html>
+ 
+ <head>Form</head>
+
+  <body>
+    <!--Form with character limit-->
+   <form id="signupForm">
+     <input id="firstName" maxlength="20" placeholder="First Name"/><br>
+     <br>
+     <input id="lastName" maxlength="20" placeholder="Last Name"/><br>
+     <br>
+     <input id="zipCode" maxlength="5" placeholder="Zip Code"/><br>
+     <br>
+     <button type="submit"><em>Submit</em></button>
+   </form>
+  <p id="error" style="color:red"></p>
+  <p id="charCount"></p>
+
+  <!-- Palindrome checker-->
+  <form id="palindromeForm">
+     <input id="userInput" type="text" placeholder="Enter word" required /><br><br>
+     <button type="submit">Check Palindrome</button><br><br>
+  </form>
+  <p id="palindromeMessage"></p>
+  <button id="resetBtn" type="button">Try Another</button>
+   <!--Color of error-->
+   <p id="error" style="color:red"></p>
+
+
+  </body>
+ <link rel="stylesheet" href="strings.css">
+ <script src="strings.js"></script>
+   
+</html>

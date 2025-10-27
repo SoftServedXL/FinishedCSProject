@@ -1,0 +1,14 @@
+body{
+    font-family: monospace;
+    background-color: bisque;
+    text-align: center;
+    margin-top: 100px;
+    color: grey
+    
+}
+button{
+    background-color: aquamarine;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
